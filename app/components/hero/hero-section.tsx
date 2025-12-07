@@ -2,11 +2,10 @@
 
 import { useRef } from "react"
 import { motion, useScroll, useTransform } from "motion/react"
-import { cn } from "~/lib/utils"
 import { Button } from "~/components/ui/button"
 import { BlurFade } from "~/components/ui/blur-fade"
 import { TypingAnimation } from "~/components/ui/typing-animation"
-import { DotPattern } from "~/components/ui/dot-pattern"
+import { Meteors } from "~/components/ui/meteors"
 import { AnimatedLogo } from "./animated-logo"
 import { env } from "~/lib/env"
 
@@ -29,7 +28,9 @@ export function HeroSection() {
   }
 
   const handleMethodologyClick = () => {
-    window.location.href = env.methodologyUrl
+    // Abrir productos en nuevas pestañas
+    window.open(env.theElenaUrl, '_blank')
+    window.open(env.gymSpaceUrl, '_blank')
   }
 
   return (
@@ -37,22 +38,33 @@ export function HeroSection() {
       ref={containerRef}
       className="relative min-h-screen flex items-center justify-center pt-16 overflow-hidden"
     >
-      {/* Background Pattern con Parallax */}
+      {/* Animated Gradient Background */}
+      <div className="absolute inset-0 z-0 pointer-events-none">
+        {/* Subtle floating orbs - grayscale */}
+        <div className="absolute top-20 left-10 w-[500px] h-[500px] bg-white/[0.03] rounded-full blur-[100px] animate-float" />
+        <div className="absolute bottom-20 right-10 w-[400px] h-[400px] bg-white/[0.02] rounded-full blur-[100px] animate-float-delayed" />
+      </div>
+      
+      {/* Meteors Layer */}
       <motion.div 
         style={{ y: backgroundY }}
-        className="absolute inset-0 -z-10"
+        className="absolute inset-0 z-0 pointer-events-none overflow-hidden"
       >
-        <DotPattern
-          className={cn(
-            "[mask-image:radial-gradient(600px_circle_at_center,white,transparent)]"
-          )}
+        <Meteors 
+          number={25}
+          minDelay={0.1}
+          maxDelay={1}
+          minDuration={1.5}
+          maxDuration={4}
+          angle={215}
+          className="!bg-white"
         />
       </motion.div>
       
       {/* Content */}
       <motion.div 
         style={{ opacity: contentOpacity }}
-        className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
+        className="relative z-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
       >
         {/* Logo Animado con Parallax */}
         <motion.div style={{ y: logoY }}>
@@ -70,14 +82,17 @@ export function HeroSection() {
             delay={800}
             duration={80}
           >
-            Vibe Engineering
+            Desarrollo de Software con IA
           </TypingAnimation>
         </div>
         
         {/* Subheadline */}
         <BlurFade delay={2.5} inView>
-          <p className="hero-subheadline max-w-2xl mx-auto">
-            IA en todo el ciclo de desarrollo, no solo en el código
+          <p className="hero-subheadline max-w-3xl mx-auto mb-4">
+            Somos Veloxia. Construimos productos digitales de alta calidad integrando IA en todo el ciclo de desarrollo — desde la concepción hasta el lanzamiento.
+          </p>
+          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+            Consultoría • Conferencias • Capacitación
           </p>
         </BlurFade>
         
@@ -95,7 +110,7 @@ export function HeroSection() {
               variant="outline"
               onClick={handleMethodologyClick}
             >
-              Ver metodología
+              Ver productos
             </Button>
           </div>
         </BlurFade>
