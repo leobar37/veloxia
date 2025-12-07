@@ -10,6 +10,11 @@ import {
 import type { Route } from "./+types/root";
 import "./app.css";
 
+// React Grab - AI visual context tool (development only, client-side)
+if (import.meta.env.DEV && typeof window !== "undefined") {
+  import("react-grab");
+}
+
 export const links: Route.LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
   {

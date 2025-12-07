@@ -1,13 +1,32 @@
-import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+import type { Route } from "./+types/home"
+import { Navbar } from "~/components/navbar/navbar"
+import { HeroSection } from "~/components/hero/hero-section"
+import { VibeEngineeringSection } from "~/components/sections/vibe-engineering-section"
+import { ServicesSection } from "~/components/sections/services-section"
+import { ProductsSection } from "~/components/sections/products-section"
+import { ComoTrabajamosSection } from "~/components/sections/como-trabajamos-section"
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
-  ];
+    { title: "Veloxia - Vibe Engineering" },
+    { 
+      name: "description", 
+      content: "IA en todo el ciclo de desarrollo, no solo en el código. Consultoría, conferencias y capacitación." 
+    },
+  ]
 }
 
 export default function Home() {
-  return <Welcome />;
+  return (
+    <>
+      <Navbar />
+      <main>
+        <HeroSection />
+        <VibeEngineeringSection />
+        <ServicesSection />
+        <ProductsSection />
+        <ComoTrabajamosSection />
+      </main>
+    </>
+  )
 }

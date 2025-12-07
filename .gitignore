@@ -5,3 +5,6 @@
 # React Router
 /.react-router/
 /build/
+
+# Scripts with sensitive data
+/public/images.ts
