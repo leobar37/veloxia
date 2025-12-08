@@ -44,18 +44,46 @@ interface TechCardProps {
 }
 
 function TechCard({ item }: TechCardProps) {
+  const isAITool = aiTools.some(ai => ai.name === item.name);
+
   return (
     <motion.div
-      whileHover={{ scale: 1.05 }}
+      whileHover={{ scale: 1.05, y: -2 }}
       className={cn(
-        "flex items-center gap-3 px-4 py-2 rounded-lg",
-        "bg-secondary/20 border border-border/30",
-        "hover:bg-secondary/30 hover:border-border/50",
+        "relative group/tech flex items-center gap-3 px-4 py-2 rounded-lg overflow-hidden",
+        "bg-secondary/20 border border-cyan-500/20",
+        "hover:bg-cyan-500/10 hover:border-cyan-400/40",
         "transition-all duration-300"
       )}
     >
-      <item.icon className={cn("w-5 h-5", item.color)} />
-      <span className="text-sm font-medium text-foreground">{item.name}</span>
+      {/* Cyber grid overlay */}
+      <div className="absolute inset-0 opacity-0 group-hover/tech:opacity-10 pointer-events-none transition-opacity duration-300"
+           style={{
+             backgroundImage: `
+               linear-gradient(90deg, cyan 1px, transparent 1px),
+               linear-gradient(0deg, cyan 1px, transparent 1px)
+             `,
+             backgroundSize: '10px 10px'
+           }}
+      />
+
+      {/* Corner indicators */}
+      <div className="absolute top-1 left-1 w-1.5 h-1.5 border-t border-l border-cyan-400/0 group-hover/tech:border-cyan-400/60 transition-all duration-300"></div>
+      <div className="absolute top-1 right-1 w-1.5 h-1.5 border-t border-r border-cyan-400/0 group-hover/tech:border-cyan-400/60 transition-all duration-300"></div>
+      <div className="absolute bottom-1 left-1 w-1.5 h-1.5 border-b border-l border-cyan-400/0 group-hover/tech:border-cyan-400/60 transition-all duration-300"></div>
+      <div className="absolute bottom-1 right-1 w-1.5 h-1.5 border-b border-r border-cyan-400/0 group-hover/tech:border-cyan-400/60 transition-all duration-300"></div>
+
+      <item.icon className={cn(
+        "w-5 h-5 transition-all duration-300",
+        isAITool ? item.color : "text-cyan-400",
+        isAITool ? "group-hover/tech:text-gradient-neon" : "group-hover/tech:neon-glow-cyan"
+      )} />
+      <span className={cn(
+        "text-sm font-medium transition-colors duration-300",
+        isAITool ? "text-foreground group-hover/tech:text-cyan-300" : "text-foreground"
+      )}>
+        {item.name}
+      </span>
     </motion.div>
   )
 }
@@ -66,9 +94,42 @@ export function StackSection() {
       id="stack"
       className="relative py-24 sm:py-32 overflow-hidden"
     >
-      {/* Background gradient */}
+      {/* Futuristic background */}
       <div className="absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-gradient-to-b from-background via-secondary/20 to-background" />
+
+        {/* Subtle floating elements */}
+        <div className="absolute top-1/3 left-1/5 w-80 h-80 bg-cyan-500/2 rounded-full blur-[120px] animate-float" />
+        <div className="absolute bottom-1/4 right-1/3 w-96 h-96 bg-neon-blue/1.5 rounded-full blur-[140px] animate-float-delayed" />
+
+        {/* Cyber grid lines */}
+        <div className="absolute inset-0 opacity-3">
+          <div className="absolute inset-0"
+               style={{
+                 backgroundImage: `
+                   linear-gradient(90deg, cyan 1px, transparent 1px),
+                   linear-gradient(0deg, cyan 1px, transparent 1px)
+                 `,
+                 backgroundSize: '80px 80px'
+               }}
+          />
+        </div>
+
+        {/* Horizontal scan lines */}
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <div className="absolute w-full h-px bg-gradient-to-r from-transparent via-cyan-500/8 to-transparent opacity-40"
+               style={{
+                 top: '25%',
+                 animation: 'scan 10s linear infinite'
+               }}
+          />
+          <div className="absolute w-full h-px bg-gradient-to-r from-transparent via-neon-cyan/5 to-transparent opacity-30"
+               style={{
+                 top: '75%',
+                 animation: 'scan 15s linear infinite'
+               }}
+          />
+        </div>
       </div>
       
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -87,9 +148,9 @@ export function StackSection() {
             
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
               Herramientas{" "}
-              <span className="relative">
+              <span className="relative text-cyan-400">
                 Modernas
-                <span className="absolute -bottom-1 left-0 right-0 h-px bg-gradient-to-r from-transparent via-foreground/50 to-transparent" />
+                <span className="absolute -bottom-1 left-0 right-0 h-px bg-gradient-to-r from-transparent via-cyan-400/50 to-transparent" />
               </span>
             </h2>
             
@@ -103,7 +164,7 @@ export function StackSection() {
         {/* Tech Stack Marquee */}
         <BlurFade delay={0.2} inView>
           <div className="mb-12">
-            <h3 className="text-xl font-semibold text-foreground mb-6 text-center">
+            <h3 className="text-xl font-semibold text-cyber-blue mb-6 text-center">
               Tecnologías Principales
             </h3>
             <div className="relative">
@@ -129,7 +190,7 @@ export function StackSection() {
         {/* AI Tools Marquee */}
         <BlurFade delay={0.3} inView>
           <div>
-            <h3 className="text-xl font-semibold text-foreground mb-6 text-center">
+            <h3 className="text-xl font-semibold text-tech-accent mb-6 text-center">
               Herramientas de IA
             </h3>
             <div className="relative">

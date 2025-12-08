@@ -167,7 +167,7 @@ function HeroParallax({ products }: { products: Product[] }) {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="text-4xl md:text-7xl font-bold text-white mb-6"
+          className="text-4xl md:text-7xl font-bold text-foreground mb-6"
         >
           Productos Propios
         </motion.h2>
@@ -176,10 +176,10 @@ function HeroParallax({ products }: { products: Product[] }) {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="max-w-2xl text-lg md:text-xl text-neutral-400"
+          className="max-w-2xl text-lg md:text-xl text-muted-foreground"
         >
-          No solo construimos para otros, también creamos lo nuestro. 
-          Productos SaaS diseñados con Vibe Engineering, desde el concepto hasta producción.
+          No solo construimos para otros, también creamos lo nuestro.
+          Productos SaaS diseñados con <span className="text-gradient-neon font-semibold">Vibe Engineering</span>, desde el <span className="text-cyber-blue">concepto</span> hasta <span className="text-tech-accent">producción</span>.
         </motion.p>
       </div>
 
@@ -251,23 +251,49 @@ function ProductCard({
           src={product.thumbnail}
           height="600"
           width="600"
-          className="object-cover object-left-top absolute h-full w-full inset-0 rounded-xl border border-neutral-800"
+          className="object-cover object-left-top absolute h-full w-full inset-0 rounded-xl border border-cyan-500/30 transition-all duration-300 group-hover/product:border-cyan-400"
           alt={product.title}
         />
       </a>
-      
-      {/* Hover overlay */}
-      <div className="absolute inset-0 h-full w-full opacity-0 group-hover/product:opacity-90 bg-black pointer-events-none rounded-xl transition-opacity duration-300"></div>
-      
+
+      {/* Cyber grid overlay */}
+      <div className="absolute inset-0 h-full w-full opacity-0 group-hover/product:opacity-20 pointer-events-none rounded-xl transition-opacity duration-300"
+           style={{
+             backgroundImage: `
+               linear-gradient(90deg, cyan 1px, transparent 1px),
+               linear-gradient(0deg, cyan 1px, transparent 1px)
+             `,
+             backgroundSize: '20px 20px'
+           }}
+      />
+
+      {/* Futuristic hover overlay */}
+      <div className="absolute inset-0 h-full w-full opacity-0 group-hover/product:opacity-90 bg-gradient-to-t from-black/95 via-black/50 to-transparent pointer-events-none rounded-xl transition-all duration-300"></div>
+
+      {/* Scan line effect on hover */}
+      <div className="absolute inset-0 h-full w-full opacity-0 group-hover/product:opacity-100 pointer-events-none rounded-xl overflow-hidden transition-opacity duration-300">
+        <div className="absolute w-full h-px bg-gradient-to-r from-transparent via-cyan-400 to-transparent"
+             style={{
+               animation: 'scan 2s linear infinite'
+             }}
+        />
+      </div>
+
       {/* Title and description on hover */}
-      <div className="absolute inset-x-4 bottom-4 opacity-0 group-hover/product:opacity-100 transition-opacity duration-300">
-        <h3 className="text-white font-bold text-xl mb-1">
+      <div className="absolute inset-x-4 bottom-4 opacity-0 group-hover/product:opacity-100 transition-all duration-300 transform translate-y-2 group-hover/product:translate-y-0">
+        <h3 className={`${product.title === 'TheElena.me' ? 'neon-glow-cyan' : 'neon-glow-blue'} font-bold text-xl mb-1`}>
           {product.title}
         </h3>
         <p className="text-neutral-300 text-sm">
           {product.description}
         </p>
       </div>
+
+      {/* Corner indicators */}
+      <div className="absolute top-2 left-2 w-3 h-3 border-t-2 border-l-2 border-cyan-400 opacity-0 group-hover/product:opacity-100 transition-opacity duration-300"></div>
+      <div className="absolute top-2 right-2 w-3 h-3 border-t-2 border-r-2 border-cyan-400 opacity-0 group-hover/product:opacity-100 transition-opacity duration-300"></div>
+      <div className="absolute bottom-2 left-2 w-3 h-3 border-b-2 border-l-2 border-cyan-400 opacity-0 group-hover/product:opacity-100 transition-opacity duration-300"></div>
+      <div className="absolute bottom-2 right-2 w-3 h-3 border-b-2 border-r-2 border-cyan-400 opacity-0 group-hover/product:opacity-100 transition-opacity duration-300"></div>
     </motion.div>
   );
 }

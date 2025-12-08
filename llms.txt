@@ -1,0 +1,33 @@
+# Veloxia
+
+> Veloxia es una consultora de desarrollo de software especializada en Vibe Engineering - una metodología propia que integra IA en todo el ciclo de desarrollo, no solo en la escritura de código. A diferencia del "vibe coding" que solo usa asistentes de IA para programar, nuestro enfoque abarca desde los requisitos hasta el analytics, garantizando productos de calidad con ingeniería sólida.
+
+Nuestra filosofía es: "Para aprovechar más la IA, hay que ser un buen ingeniero".
+
+## Servicios
+
+- [Consultoría](#): Desarrollo de software a medida con IA integrada en todo el proceso
+- [Conferencias](#): Charlas sobre herramientas AI, Vibe Engineering y tendencias en desarrollo
+- [Capacitación](#): Workshops prácticos para equipos que quieren adoptar IA en su flujo de trabajo
+
+## Productos Propios
+
+- [TheElena.me](https://theelena.me): Plataforma de gestión de contenidos
+- [Gym-Space.com](https://gym-space.com): Software para gestión de gimnasios
+
+Demostramos nuestra capacidad no solo construyendo para clientes, sino creando productos propios exitosos.
+
+## Metodología Vibe Engineering
+
+Aplicamos IA en cada fase:
+1. **Discovery**: Análisis de requisitos con IA
+2. **Design**: Prototipado asistido por IA
+3. **Development**: Código con pair programming con IA
+4. **Testing**: Testing automatizado generado por IA
+5. **Deployment**: CI/CD optimizado con IA
+6. **Analytics**: Insights generados por IA
+
+## Contacto
+
+- **Website**: https://veloxia.pe
+- **Calendly**: Agenda una llamada con nosotros

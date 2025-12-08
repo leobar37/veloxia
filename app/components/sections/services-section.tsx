@@ -26,55 +26,55 @@ const services: ServiceCard[] = [
     content: () => (
       <div className="space-y-4 text-neutral-300">
         <p>
-          <strong className="text-white">Construimos tu producto de software de inicio a fin</strong>, aplicando 
-          Vibe Engineering para integrar IA en cada fase del desarrollo.
+          <strong className="text-foreground">Construimos tu producto de software de inicio a fin</strong>, aplicando
+          <span className="text-gradient-neon"> Vibe Engineering</span> para integrar <span className="text-tech-accent">IA</span> en cada fase del desarrollo.
         </p>
-        
+
         <div className="space-y-3">
           <div>
-            <h4 className="font-semibold text-white mb-1">
+            <h4 className="font-semibold text-cyber-blue mb-1">
               🎯 De la idea al producto en producción
             </h4>
             <p className="text-sm">
-              No solo asesoramos, <strong className="text-white">desarrollamos el producto completo</strong>: 
-              arquitectura, frontend, backend, integraciones, deployment y monitoring.
+              No solo asesoramos, <strong className="text-foreground">desarrollamos el producto completo</strong>:
+              arquitectura, <span className="text-cyan-400">frontend</span>, <span className="text-cyan-400">backend</span>, integraciones, deployment y monitoring.
             </p>
           </div>
 
           <div>
-            <h4 className="font-semibold text-white mb-1">
+            <h4 className="font-semibold text-tech-accent mb-1">
               🚀 MVPs en 4-6 semanas, productos completos en 2-3 meses
             </h4>
             <p className="text-sm">
-              Aplicamos Vibe Engineering para acelerar desarrollo sin sacrificar calidad. 
+              Aplicamos Vibe Engineering para <span className="text-data-green">acelerar desarrollo</span> sin sacrificar calidad.
               Demos semanales, comunicación constante, entregas iterativas.
             </p>
           </div>
 
           <div>
-            <h4 className="font-semibold text-white mb-1">
+            <h4 className="font-semibold text-cyber-blue mb-1">
               🔧 Stack moderno y battle-tested
             </h4>
             <p className="text-sm">
-              React/Next.js, TypeScript, Tailwind, Supabase/Firebase, Vercel/Railway. 
-              Desarrollo acelerado con Cursor, Claude, v0.dev, Lovable.
+              React/Next.js, TypeScript, Tailwind, Supabase/Firebase, Vercel/Railway.
+              Desarrollo acelerado con <span className="text-gradient-neon">Cursor, Claude, v0.dev, Lovable</span>.
             </p>
           </div>
 
           <div>
-            <h4 className="font-semibold text-white mb-1">
+            <h4 className="font-semibold text-tech-accent mb-1">
               🤝 Equipo dedicado que entiende tu negocio
             </h4>
             <p className="text-sm">
-              No somos una agencia genérica. Trabajamos contigo como co-founders técnicos, 
+              No somos una agencia genérica. Trabajamos contigo como <span className="text-cyan-400">co-founders técnicos</span>,
               entendiendo el problema de negocio antes de escribir código.
             </p>
           </div>
         </div>
 
-        <div className="pt-2 border-t border-neutral-700">
-          <p className="text-sm font-medium text-white">
-            ✨ Ideal para: Startups que necesitan su primer producto, empresas que quieren 
+        <div className="pt-2 border-t border-cyan-500/20">
+          <p className="text-sm font-medium text-foreground">
+            ✨ Ideal para: <span className="text-cyan-400">Startups</span> que necesitan su primer producto, empresas que quieren
             modernizar sistemas legacy, founders no-técnicos con una idea validada.
           </p>
         </div>
@@ -91,45 +91,45 @@ const services: ServiceCard[] = [
     content: () => (
       <div className="space-y-4 text-neutral-300">
         <p>
-          Llevamos a tu equipo u organización charlas técnicas y motivacionales 
-          sobre cómo aprovechar la IA en el desarrollo de software.
+          Llevamos a tu equipo u organización <span className="text-cyber-blue">charlas técnicas</span> y motivacionales
+          sobre cómo aprovechar la <span className="text-tech-accent">IA</span> en el desarrollo de software.
         </p>
-        
+
         <div className="space-y-3">
           <div>
-            <h4 className="font-semibold text-white mb-1">
-              🧠 De Vibe Coding a Vibe Engineering
+            <h4 className="font-semibold text-cyber-blue mb-1">
+              🧠 De Vibe Coding a <span className="text-gradient-neon">Vibe Engineering</span>
             </h4>
             <p className="text-sm">
-              La evolución de la programación con IA: cómo pasar de copiar código 
-              generado a diseñar sistemas completos asistidos por agentes.
+              La evolución de la programación con IA: cómo pasar de copiar código
+              generado a <span className="text-data-green">diseñar sistemas completos</span> asistidos por agentes.
             </p>
           </div>
 
           <div>
-            <h4 className="font-semibold text-white mb-1">
+            <h4 className="font-semibold text-tech-accent mb-1">
               ⚡ Herramientas que debes conocer en 2025
             </h4>
             <p className="text-sm">
-              Cursor, Claude, v0.dev, Lovable, Bolt.new, Vercel AI SDK: demos 
-              en vivo mostrando cómo acelerar tu flujo de trabajo 10x.
+              <span className="text-gradient-neon">Cursor, Claude, v0.dev, Lovable, Bolt.new</span>, Vercel AI SDK: demos
+              en vivo mostrando cómo <span className="text-data-green">acelerar tu flujo de trabajo 10x</span>.
             </p>
           </div>
 
           <div>
-            <h4 className="font-semibold text-white mb-1">
+            <h4 className="font-semibold text-cyber-blue mb-1">
               🎯 Casos de uso reales y lecciones aprendidas
             </h4>
             <p className="text-sm">
-              Desde productos exitosos hasta errores comunes al integrar IA. 
-              Compartimos nuestra experiencia construyendo TheElena.me y más.
+              Desde productos exitosos hasta errores comunes al integrar IA.
+              Compartimos nuestra experiencia construyendo <span className="text-cyan-400">TheElena.me</span> y más.
             </p>
           </div>
         </div>
 
-        <div className="pt-2 border-t border-neutral-700">
-          <p className="text-sm font-medium text-white">
-            🎪 Formatos: Keynotes, workshops técnicos, paneles de discusión. 
+        <div className="pt-2 border-t border-cyan-500/20">
+          <p className="text-sm font-medium text-foreground">
+            🎪 Formatos: <span className="text-cyan-400">Keynotes</span>, workshops técnicos, paneles de discusión.
             Presencial o remoto.
           </p>
         </div>
@@ -146,45 +146,45 @@ const services: ServiceCard[] = [
     content: () => (
       <div className="space-y-4 text-neutral-300">
         <p>
-          Programas de capacitación práctica para que tu equipo domine las 
-          herramientas de IA y aplique Vibe Engineering desde el día uno.
+          Programas de <span className="text-cyber-blue">capacitación práctica</span> para que tu equipo domine las
+          herramientas de IA y aplique <span className="text-gradient-neon">Vibe Engineering</span> desde el día uno.
         </p>
-        
+
         <div className="space-y-3">
           <div>
-            <h4 className="font-semibold text-white mb-1">
+            <h4 className="font-semibold text-cyber-blue mb-1">
               🛠️ Hands-on con herramientas modernas
             </h4>
             <p className="text-sm">
-              Sesiones prácticas de 4-8 horas donde tu equipo aprende a usar 
-              Cursor, GitHub Copilot, Claude Projects, y workflow con agentes IA.
+              Sesiones prácticas de 4-8 horas donde tu equipo aprende a usar
+              <span className="text-gradient-neon"> Cursor, GitHub Copilot, Claude Projects</span>, y workflow con agentes IA.
             </p>
           </div>
 
           <div>
-            <h4 className="font-semibold text-white mb-1">
-              📐 Prompt Engineering para desarrolladores
+            <h4 className="font-semibold text-tech-accent mb-1">
+              📐 <span className="text-data-green">Prompt Engineering</span> para desarrolladores
             </h4>
             <p className="text-sm">
-              Técnicas avanzadas de prompt engineering aplicadas a arquitectura, 
-              code review, testing, y documentación automatizada.
+              Técnicas avanzadas de prompt engineering aplicadas a <span className="text-cyan-400">arquitectura</span>,
+              code review, <span className="text-cyan-400">testing</span>, y documentación automatizada.
             </p>
           </div>
 
           <div>
-            <h4 className="font-semibold text-white mb-1">
+            <h4 className="font-semibold text-cyber-blue mb-1">
               🔄 Integración en tu pipeline existente
             </h4>
             <p className="text-sm">
-              Ayudamos a tu equipo a integrar IA en su flujo actual: desde el 
-              diseño de features hasta CI/CD y monitoreo automatizado.
+              Ayudamos a tu equipo a integrar IA en su flujo actual: desde el
+              diseño de features hasta <span className="text-data-green">CI/CD</span> y monitoreo automatizado.
             </p>
           </div>
         </div>
 
-        <div className="pt-2 border-t border-neutral-700">
-          <p className="text-sm font-medium text-white">
-            🎓 Programas personalizados según el nivel de tu equipo: junior, mid, senior.
+        <div className="pt-2 border-t border-cyan-500/20">
+          <p className="text-sm font-medium text-foreground">
+            🎓 Programas personalizados según el nivel de tu equipo: <span className="text-cyan-400">junior</span>, <span className="text-tech-accent">mid</span>, <span className="text-data-green">senior</span>.
           </p>
         </div>
       </div>
@@ -217,7 +217,43 @@ export function ServicesSection() {
   useOutsideClick(ref, () => setActive(null));
 
   return (
-    <section id="servicios" className="relative py-24 bg-black">
+    <section id="servicios" className="relative py-24 bg-black overflow-hidden">
+      {/* Futuristic background */}
+      <div className="absolute inset-0 -z-10">
+        {/* Subtle floating elements */}
+        <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-cyan-500/2 rounded-full blur-[140px] animate-float" />
+        <div className="absolute bottom-1/3 left-1/5 w-80 h-80 bg-neon-blue/1.5 rounded-full blur-[120px] animate-float-delayed" />
+
+        {/* Cyber grid lines */}
+        <div className="absolute inset-0 opacity-3">
+          <div className="absolute inset-0"
+               style={{
+                 backgroundImage: `
+                   linear-gradient(90deg, cyan 1px, transparent 1px),
+                   linear-gradient(0deg, cyan 1px, transparent 1px)
+                 `,
+                 backgroundSize: '100px 100px'
+               }}
+          />
+        </div>
+
+        {/* Scanning lines */}
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <div className="absolute w-full h-px bg-gradient-to-r from-transparent via-cyan-500/6 to-transparent opacity-30"
+               style={{
+                 top: '35%',
+                 animation: 'scan 14s linear infinite'
+               }}
+          />
+          <div className="absolute w-full h-px bg-gradient-to-r from-transparent via-neon-cyan/4 to-transparent opacity-20"
+               style={{
+                 top: '65%',
+                 animation: 'scan 20s linear infinite'
+               }}
+          />
+        </div>
+      </div>
+
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center mb-16">
@@ -226,9 +262,9 @@ export function ServicesSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
-            className="text-4xl md:text-5xl font-bold text-white mb-4"
+            className="text-4xl md:text-5xl font-bold text-foreground mb-4"
           >
-            Cómo te podemos ayudar
+            Cómo te podemos <span className="text-cyan-400">ayudar</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -273,8 +309,24 @@ export function ServicesSection() {
                 <motion.div
                   layoutId={`card-${active.title}-${id}`}
                   ref={ref}
-                  className="w-full max-w-2xl h-full md:h-fit md:max-h-[90%] flex flex-col bg-neutral-900 sm:rounded-3xl overflow-hidden shadow-2xl border border-neutral-800"
+                  className="w-full max-w-2xl h-full md:h-fit md:max-h-[90%] flex flex-col bg-secondary/30 sm:rounded-3xl overflow-hidden shadow-2xl border border-cyan-500/20"
                 >
+                  {/* Cyber grid overlay for modal */}
+                  <div className="absolute inset-0 opacity-5 pointer-events-none"
+                       style={{
+                         backgroundImage: `
+                           linear-gradient(90deg, cyan 1px, transparent 1px),
+                           linear-gradient(0deg, cyan 1px, transparent 1px)
+                         `,
+                         backgroundSize: '20px 20px'
+                       }}
+                  />
+
+                  {/* Corner indicators for modal */}
+                  <div className="absolute top-3 left-3 w-3 h-3 border-t border-l border-cyan-400/60"></div>
+                  <div className="absolute top-3 right-3 w-3 h-3 border-t border-r border-cyan-400/60"></div>
+                  <div className="absolute bottom-3 left-3 w-3 h-3 border-b border-l border-cyan-400/60"></div>
+                  <div className="absolute bottom-3 right-3 w-3 h-3 border-b border-r border-cyan-400/60"></div>
                   {/* Expanded Card Image */}
                   <motion.div layoutId={`image-${active.title}-${id}`}>
                     <img
@@ -316,7 +368,7 @@ export function ServicesSection() {
                         href={active.ctaLink}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="shrink-0 px-6 py-3 text-sm rounded-full font-bold bg-white text-black hover:bg-neutral-200 transition-colors"
+                        className="shrink-0 px-6 py-3 text-sm rounded-full font-bold bg-gradient-cyber text-foreground border border-cyan-500/30 hover:border-cyan-400/60 hover:shadow-lg hover:shadow-cyan-500/20 transition-all duration-300"
                       >
                         {active.ctaText}
                       </motion.a>
@@ -352,10 +404,26 @@ export function ServicesSection() {
                 layoutId={`card-${card.title}-${id}`}
                 key={card.title}
                 onClick={() => setActive(card)}
-                className="group relative flex flex-col rounded-2xl overflow-hidden cursor-pointer bg-neutral-900 hover:bg-neutral-800 transition-colors border border-neutral-800"
+                className="group relative flex flex-col rounded-2xl overflow-hidden cursor-pointer bg-secondary/30 hover:bg-cyan-500/10 transition-all duration-300 border border-cyan-500/20 hover:border-cyan-400/40"
                 whileHover={{ y: -4 }}
                 transition={{ duration: 0.2 }}
               >
+                {/* Cyber grid overlay */}
+                <div className="absolute inset-0 opacity-0 group-hover:opacity-10 pointer-events-none transition-opacity duration-300"
+                     style={{
+                       backgroundImage: `
+                         linear-gradient(90deg, cyan 1px, transparent 1px),
+                         linear-gradient(0deg, cyan 1px, transparent 1px)
+                       `,
+                       backgroundSize: '15px 15px'
+                     }}
+                />
+
+                {/* Corner indicators */}
+                <div className="absolute top-2 left-2 w-2 h-2 border-t border-l border-cyan-400/0 group-hover:border-cyan-400/60 transition-all duration-300"></div>
+                <div className="absolute top-2 right-2 w-2 h-2 border-t border-r border-cyan-400/0 group-hover:border-cyan-400/60 transition-all duration-300"></div>
+                <div className="absolute bottom-2 left-2 w-2 h-2 border-b border-l border-cyan-400/0 group-hover:border-cyan-400/60 transition-all duration-300"></div>
+                <div className="absolute bottom-2 right-2 w-2 h-2 border-b border-r border-cyan-400/0 group-hover:border-cyan-400/60 transition-all duration-300"></div>
                 {/* Card Image */}
                 <motion.div 
                   layoutId={`image-${card.title}-${id}`}
@@ -371,7 +439,7 @@ export function ServicesSection() {
                   {/* Icon on image */}
                   <motion.div
                     layoutId={`icon-${card.title}-${id}`}
-                    className="absolute top-4 left-4 text-4xl drop-shadow-lg"
+                    className="absolute top-4 left-4 text-4xl drop-shadow-lg group-hover:text-cyan-300 transition-colors duration-300"
                   >
                     {card.icon}
                   </motion.div>
@@ -381,18 +449,18 @@ export function ServicesSection() {
                 <div className="p-6 flex flex-col gap-2">
                   <motion.h3
                     layoutId={`title-${card.title}-${id}`}
-                    className="font-bold text-xl text-white"
+                    className="font-bold text-xl text-foreground group-hover:text-cyan-300 transition-colors duration-300"
                   >
                     {card.title}
                   </motion.h3>
                   <motion.p
                     layoutId={`description-${card.description}-${id}`}
-                    className="text-neutral-400 text-sm"
+                    className="text-muted-foreground text-sm"
                   >
                     {card.description}
                   </motion.p>
 
-                  <div className="mt-2 text-sm text-neutral-500 group-hover:text-neutral-300 transition-colors">
+                  <div className="mt-2 text-sm text-muted-foreground group-hover:text-cyan-400 transition-colors duration-300">
                     Clic para ver más →
                   </div>
                 </div>

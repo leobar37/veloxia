@@ -40,9 +40,30 @@ export function HeroSection() {
     >
       {/* Animated Gradient Background */}
       <div className="absolute inset-0 z-0 pointer-events-none">
-        {/* Subtle floating orbs - grayscale */}
-        <div className="absolute top-20 left-10 w-[500px] h-[500px] bg-white/[0.03] rounded-full blur-[100px] animate-float" />
-        <div className="absolute bottom-20 right-10 w-[400px] h-[400px] bg-white/[0.02] rounded-full blur-[100px] animate-float-delayed" />
+        {/* Futuristic floating orbs with neon accents */}
+        <div className="absolute top-20 left-10 w-[500px] h-[500px] bg-gradient-cyber opacity-10 rounded-full blur-[100px] animate-float" />
+        <div className="absolute bottom-20 right-10 w-[400px] h-[400px] bg-gradient-neon opacity-8 rounded-full blur-[100px] animate-float-delayed" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-cyan-500/5 rounded-full blur-[150px] animate-pulse-slow" />
+
+        {/* Cyber grid lines */}
+        <div className="absolute inset-0 opacity-20">
+          <div className="absolute inset-0" style={{
+            backgroundImage: `
+              linear-gradient(90deg, cyan 1px, transparent 1px),
+              linear-gradient(0deg, cyan 1px, transparent 1px)
+            `,
+            backgroundSize: '50px 50px',
+            transform: 'perspective(500px) rotateX(60deg) translateY(-100px)'
+          }} />
+        </div>
+
+        {/* Scanning lines */}
+        <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute w-full h-px bg-gradient-to-r from-transparent via-cyan-500 to-transparent opacity-30 animate-pulse"
+               style={{ top: '20%', animation: 'scan 4s linear infinite' }} />
+          <div className="absolute w-full h-px bg-gradient-to-r from-transparent via-neon-cyan to-transparent opacity-20"
+               style={{ top: '60%', animation: 'scan 6s linear infinite' }} />
+        </div>
       </div>
       
       {/* Meteors Layer */}
@@ -50,14 +71,14 @@ export function HeroSection() {
         style={{ y: backgroundY }}
         className="absolute inset-0 z-0 pointer-events-none overflow-hidden"
       >
-        <Meteors 
+        <Meteors
           number={25}
           minDelay={0.1}
           maxDelay={1}
           minDuration={1.5}
           maxDuration={4}
           angle={215}
-          className="!bg-white"
+          className="!bg-gradient-to-r from-cyan-400 to-blue-500"
         />
       </motion.div>
       
@@ -89,26 +110,28 @@ export function HeroSection() {
         {/* Subheadline */}
         <BlurFade delay={2.5} inView>
           <p className="hero-subheadline max-w-3xl mx-auto mb-4">
-            Somos Veloxia. Construimos productos digitales de alta calidad integrando IA en todo el ciclo de desarrollo — desde la concepción hasta el lanzamiento.
+            Somos <span className="neon-glow-cyan font-semibold">Veloxia</span>. Construimos productos digitales de alta calidad integrando <span className="text-gradient-neon font-medium">IA</span> en todo el ciclo de desarrollo — desde la concepción hasta el lanzamiento.
           </p>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Consultoría • Conferencias • Capacitación
+            <span className="text-cyber-blue">Consultoría</span> • <span className="text-tech-accent">Conferencias</span> • <span className="text-data-green">Capacitación</span>
           </p>
         </BlurFade>
         
         {/* CTAs */}
         <BlurFade delay={3.0} inView>
           <div className="flex flex-col sm:flex-row gap-4 justify-center mt-10">
-            <Button 
+            <Button
               size="lg"
               onClick={handleCalendlyClick}
+              className="bg-gradient-cyber hover:opacity-90 transition-all duration-300 border-0 text-white font-medium shadow-lg shadow-cyan-500/20"
             >
               Agenda una llamada
             </Button>
-            <Button 
-              size="lg" 
+            <Button
+              size="lg"
               variant="outline"
               onClick={handleMethodologyClick}
+              className="border-cyan-500/50 text-cyan-400 hover:bg-cyan-500/10 transition-all duration-300 hover:border-cyan-400 hover:shadow-lg hover:shadow-cyan-500/20"
             >
               Ver productos
             </Button>
